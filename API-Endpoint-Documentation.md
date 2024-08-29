@@ -1,0 +1,1 @@
+This documentation of the implemented API endpoints in the backend can be used to ensure a smooth usage by the frontend team.
